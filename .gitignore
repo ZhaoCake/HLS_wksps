@@ -39,3 +39,22 @@
 
 # debug information files
 *.dwo
+
+# Vitis HLS
+hls_prj/
+.Xil/
+*.log
+*.jou
+*.str
+*.wdb
+*.wcfg
+*.xml
+csim.exe
+csim.exe.*
+csim/
+sim/
+syn/
+solution*/
+impl/
+vitis_hls.log
+
